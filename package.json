@@ -17,7 +17,7 @@
     "@fontsource/instrument-sans": "^6.0.0",
     "@fontsource/jetbrains-mono": "^6.0.0",
     "@fontsource/playfair-display": "^6.0.0",
-    "@fontsource/spectral": "^5.3.1",
+    "@fontsource/spectral": "^6.0.0",
     "astro": "^7.5.2"
   }
 }
